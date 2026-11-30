@@ -140,11 +140,13 @@ namespace Estoque{
         }
         cout << "Informe o codigo do produto para excluir: ";
         cin >> cod;
-        indice + buscarPorCodigo(estoque, *qtd, cod);
+        indice = buscarPorCodigo(estoque, *qtd, cod);
         if (indice == -1){
             cout << "Produto com Codigo " << cod << "nao encontrado";
             return;
         }
+        p = estoque + indice;
+        ultimo = estoque + (*qtd - 1);
         while (p < ultimo){
             *p = *(p + 1);
             p++;
