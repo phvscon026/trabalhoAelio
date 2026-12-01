@@ -2,7 +2,7 @@
 #define PRODUTO_H
 struct Produto{
     int codigo;
-    char nome[50];
+    char nome[100];
     int quantidade;
     float preco;
 };
